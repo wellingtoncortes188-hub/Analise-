@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Institucional Wyckoff-Elliott</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0a0a0a">
+</head>
+<body style="background:#0a0a0a;color:#00ffcc;font-family:Arial;text-align:center;">
+  <h1>Sistema Institucional</h1>
+  <p>Análise Wyckoff • Elliott • Volume • POC</p>
+
+  <input type="file" id="imageInput" accept="image/*">
+  <br><br>
+  <img id="preview" style="max-width:90%;border:2px solid #00ffcc;border-radius:10px;">
+  <br><br>
+  <button onclick="analisar()">Analisar Gráfico</button>
+
+  <p id="resultado"></p>
+
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+</body>
+</html>
